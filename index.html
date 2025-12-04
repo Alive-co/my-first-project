@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>我的第一个前端项目</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Microsoft YaHei', sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 20px;
+        }
+        
+        .container {
+            max-width: 800px;
+            margin: 50px auto;
+            background: white;
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.1);
+        }
+        
+        h1 {
+            color: #667eea;
+            margin-bottom: 20px;
+            border-bottom: 3px solid #667eea;
+            padding-bottom: 10px;
+        }
+        
+        .date {
+            color: #666;
+            margin-bottom: 30px;
+            font-size: 14px;
+        }
+        
+        .goals {
+            background: #f8f9fa;
+            padding: 20px;
+            border-radius: 10px;
+            margin: 20px 0;
+        }
+        
+        .goals h2 {
+            color: #333;
+            margin-bottom: 15px;
+        }
+        
+        .goals ul {
+            padding-left: 20px;
+        }
+        
+        .goals li {
+            margin-bottom: 8px;
+        }
+        
+        .button {
+            display: inline-block;
+            background: #667eea;
+            color: white;
+            padding: 12px 30px;
+            border-radius: 50px;
+            text-decoration: none;
+            margin-top: 20px;
+            font-weight: bold;
+            transition: all 0.3s;
+        }
+        
+        .button:hover {
+            background: #5a67d8;
+            transform: translateY(-2px);
+            box-shadow: 0 10px 20px rgba(102, 126, 234, 0.3);
+        }
+        
+        footer {
+            margin-top: 40px;
+            text-align: center;
+            color: #666;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🚀 我的前端学习之旅开始！</h1>
+        
+        <p class="date">开始日期：2024年X月X日</p>
+        
+        <p>你好！我是Alive，这是我GitHub上的第一个项目。我将用四个月时间系统学习前端开发，目标是找到前端实习工作。</p>
+        
+        <div class="goals">
+            <h2>🎯 学习计划</h2>
+            <ul>
+                <li><strong>第1个月</strong>：HTML5 + CSS3 + JavaScript基础</li>
+                <li><strong>第2个月</strong>：Vue.js + 网络请求 + 工程化</li>
+                <li><strong>第3个月</strong>：Vue3 + TypeScript + 电商项目实战</li>
+                <li><strong>第4个月</strong>：面试准备 + 项目优化</li>
+            </ul>
+        </div>
+        
+        <p>每天学习时间：工作日2小时，周末4小时</p>
+        <p>坚持就是胜利，一起加油！</p>
+        
+        <a href="#" class="button">查看我的学习进度</a>
+        
+        <footer>
+            <p>项目地址：<a href="https://github.com/Alive-co/my-first-project" target="_blank">GitHub仓库</a></p>
+            <p>© 2024 Alive - 前端学习记录</p>
+        </footer>
+    </div>
+    
+    <script>
+        // 添加简单的交互
+        document.querySelector('.button').addEventListener('click', function(e) {
+            e.preventDefault();
+            const date = new Date();
+            const startDate = '2024-01-01'; // 改成你的开始日期
+            const days = Math.floor((new Date() - new Date(startDate)) / (1000*60*60*24));
+            alert(`已经坚持学习 ${days} 天！继续加油！💪`);
+        });
+        
+        // 更新日期
+        document.querySelector('.date').textContent = '开始日期：' + new Date().toLocaleDateString('zh-CN');
+    </script>
+</body>
+</html>
